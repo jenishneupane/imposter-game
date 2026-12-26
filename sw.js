@@ -2,7 +2,7 @@
  * Offline support. Everything is saved on the first visit, then served from the
  * phone. Change VERSION each time you deploy so players get the new files.
  */
-const VERSION = 'imposter-2';
+const VERSION = 'imposter-3';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'js/words.js', 'js/game.js', 'js/faces.js', 'js/app.js',

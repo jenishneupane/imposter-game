@@ -59,11 +59,13 @@ button{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:tran
 .hero p{max-width:34ch;margin:8px auto 22px;text-align:center;font-size:19px;line-height:1.35;text-wrap:balance}
 .setup{max-width:1040px;margin:auto;padding:34px var(--pad) 130px;display:grid;gap:44px}
 .setup h2{font-size:30px;margin-bottom:14px}
-.players li{display:flex;align-items:flex-end;gap:12px;border-bottom:2.5px solid var(--line)}
-.players .pic{width:46px;flex:none;margin-bottom:-1px}
-.players input{flex:1;height:60px;padding:0;border:0;background:none;font-size:20px;font-weight:600;outline-offset:-4px;border-radius:8px}
+.tip{color:var(--soft);margin:-8px 0 12px}
+.players{display:grid;gap:10px}
+.players li{display:flex;align-items:center;gap:10px}
+.players .pic{width:46px;flex:none;cursor:pointer}
+.players input{flex:1;height:54px;padding:0 16px;border:2.5px solid var(--line);background:var(--well);font-size:20px;font-weight:600;outline-offset:1px;border-radius:14px}
 .players input::placeholder{color:var(--soft);opacity:1}
-.icon{width:44px;height:44px;margin-bottom:8px;border:0;border-radius:50%;background:none;display:grid;place-items:center;flex:none}
+.icon{width:44px;height:44px;border:0;border-radius:50%;background:none;display:grid;place-items:center;flex:none}
 .icon svg{width:20px;height:20px;stroke:currentColor;stroke-width:3;stroke-linecap:round;fill:none}
 .icon:disabled{opacity:.25;cursor:not-allowed}
 .under{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 18px;padding-top:8px;color:var(--soft)}

@@ -100,9 +100,10 @@
       <div class="setup">
         <section aria-labelledby="who">
           <h2 id="who">Who’s playing?</h2>
+          <p class="tip">Tap a box to type a name.</p>
           <ul class="players">${state.players.map((p, i) => `
-            <li><div class="pic">${face(p.look)}</div>
-              <input id="name-${p.id}" data-name="${p.id}" value="${esc(p.name)}" placeholder="Player ${i + 1}" aria-label="Name of player ${i + 1}" maxlength="18" autocomplete="off" autocapitalize="words" enterkeyhint="next">
+            <li><label class="pic" for="name-${p.id}">${face(p.look)}</label>
+              <input id="name-${p.id}" data-name="${p.id}" value="${esc(p.name)}" placeholder="Type name ${i + 1}" aria-label="Name of player ${i + 1}" maxlength="18" autocomplete="off" autocapitalize="words" enterkeyhint="next">
               <button class="icon" id="remove-${p.id}" data-act="remove" data-id="${p.id}" aria-label="Remove ${nameOf(p.id)}"${n <= Game.MIN_PLAYERS ? ' disabled' : ''}>${ICONS.cross}</button></li>`).join('')}
           </ul>
           <div class="under">
