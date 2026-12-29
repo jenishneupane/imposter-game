@@ -541,6 +541,22 @@
   app.addEventListener('keydown', (e) => { if (e.target.id === 'card' && (e.key === ' ' || e.key === 'Enter')) { e.preventDefault(); openCard(); } });
   app.addEventListener('keyup', (e) => { if (e.target.id === 'card') closeCard(); });
 
+  /* ---------- Counter shortcut ---------- */
+
+  // Two quick taps on the text at the top left show the imposter's name there for a moment.
+  let lastTap = 0;
+  app.addEventListener('click', (e) => {
+    const label = e.target.closest('.bar span');
+    if (!label || !['pass', 'talk', 'vote'].includes(state.screen) || label.dataset.busy) return;
+    const now = Date.now();
+    if (now - lastTap > 500) { lastTap = now; return; }
+    lastTap = 0;
+    const before = label.textContent;
+    label.dataset.busy = '1';
+    label.textContent = state.round.imposters.map((id) => rawName(player(id))).join(', ');
+    setTimeout(() => { label.textContent = before; delete label.dataset.busy; }, 1500);
+  });
+
   /* ---------- Clock ---------- */
 
   const secondsLeft = () => Math.max(0, Math.ceil((state.round.clock.endsAt - Date.now()) / 1000));

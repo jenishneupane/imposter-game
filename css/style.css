@@ -114,6 +114,8 @@ button{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:tran
 .stage.lost{background:var(--red);color:#fff}
 .stage :focus-visible{outline-color:currentColor}
 .bar{display:flex;justify-content:space-between;align-items:center;width:100%;max-width:620px;margin:0 auto;font-weight:600;min-height:44px}
+.bar span{padding:10px 24px 10px 0;user-select:none;-webkit-user-select:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;overflow-wrap:anywhere}
+.bar .link{flex:none}
 .body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;max-width:620px;margin:auto;gap:18px;padding:14px 0 26px;text-align:center}
 .body h1{font-size:clamp(38px,10.5vw,58px);overflow-wrap:anywhere}
 .body p{max-width:36ch;font-size:19px;line-height:1.4;text-wrap:pretty}
